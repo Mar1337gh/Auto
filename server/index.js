@@ -33,9 +33,9 @@ app.post('/registration', async (req, res) => {
             });
         }
 
-        if (!/^[a-zA-Z0-9]{6,}$/.test(login)) {
+        if (!/^{6,}$/.test(login)) {
             return res.status(400).json({
-                message: 'Логин должен содержать минимум 6 латинских букв или цифр!'
+                message: 'Логин должен содержать минимум 6 букв или цифр!'
             });
         }
 
