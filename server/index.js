@@ -10,9 +10,7 @@ const app = express();
 const PORT = 9001;
 const URLDB='mongodb://127.0.0.1:27017/';
 
-app.use(cors({
-    origin: 'http://localhost:3000'
-}));
+app.use(cors());
 
 app.use(express.json());
 
@@ -155,7 +153,7 @@ app.post('/booking', async (req, res) => {
 
     if (!cars.includes(car)) {
       return res.status(400).json({
-        message: 'Выберите корректное помещение!'
+        message: 'Выберите корректный автомобиль!'
       });
     }
 
