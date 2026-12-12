@@ -1,0 +1,62 @@
+.account-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fffaf2;
+  border: 1px solid #d6b878;
+  border-radius: 12px;
+  color: #493426;
+  box-shadow: 0 4px 15px rgba(73, 52, 38, 0.12);
+}
+
+.account-container h2 {
+  text-align: center;
+  color: #75502f;
+  margin-bottom: 30px;
+}
+
+.account-info,
+.account-bookings {
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+  border: 1px solid #e1cda5;
+  border-radius: 10px;
+}
+
+.account-container h3 {
+  color: #75502f;
+}
+
+.account-info p {
+  margin: 12px 0;
+}
+
+.account-container button {
+  padding: 12px 20px;
+  background: #75502f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.account-container button:hover {
+  background: #967044;
+}
+
+.account-container .logout-button {
+  background: #a94442;
+}
+
+.account-container .logout-button:hover {
+  background: #843534;
+}
+
+@media (max-width: 600px) {
+  .account-container {
+    margin: 20px 10px;
+    padding: 18px;
+  }
+}

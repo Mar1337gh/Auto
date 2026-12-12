@@ -1,0 +1,121 @@
+/* Страница входа */
+.auth-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    background: #f8f3e9;
+    box-sizing: border-box;
+}
+
+/* Карточка авторизации */
+.auth-form {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: #fffaf2;
+    border: 1px solid #d6b878;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(73, 52, 38, 0.13);
+    box-sizing: border-box;
+}
+
+/* Заголовок */
+.auth-form h2 {
+    margin: 0 0 12px;
+    text-align: center;
+    color: #75502f;
+    font-size: 28px;
+}
+
+/* Описание */
+.auth-form > p {
+    text-align: center;
+    color: #806c59;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+/* Поля ввода */
+.auth-form input {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 13px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #c8a66a;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #493426;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Активное поле */
+.auth-form input:focus {
+    border-color: #967044;
+    box-shadow: 0 0 5px rgba(150, 112, 68, 0.3);
+}
+
+/* Кнопка входа */
+.auth-form button {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 13px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 7px;
+    background: #75502f;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.auth-form button:hover {
+    background: #967044;
+}
+
+/* Ссылка на регистрацию */
+.auth-form span {
+    color: #967044;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-form span:hover {
+    text-decoration: underline;
+}
+
+/* Адаптация под смартфон 390 × 844 */
+@media screen and (max-width: 390px) {
+    .auth-container {
+        width: 100%;
+        padding: 20px 12px;
+    }
+
+    .auth-form {
+        width: 100%;
+        max-width: 100%;
+        padding: 24px 16px;
+    }
+
+    .auth-form h2 {
+        font-size: 23px;
+    }
+
+    .auth-form input {
+        min-height: 46px;
+        font-size: 16px;
+    }
+
+    .auth-form button {
+        min-height: 46px;
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,17 @@
+.Footer {
+ max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fffaf2;
+  border: 1px solid #d6b878;
+  border-radius: 12px;
+  color: #493426;
+  box-shadow: 0 4px 15px rgba(73, 52, 38, 0.12);
+}
+.Footer button {
+    border: none;
+  background: transparent;
+  color: #593522;
+  cursor: pointer;
+  font-size: 15px;
+}

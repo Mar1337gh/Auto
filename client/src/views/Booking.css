@@ -1,0 +1,63 @@
+.booking-container {
+
+}
+.booking-form {
+  width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: #fffaf2;
+    border: 1px solid #d6b878;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(73, 52, 38, 0.13);
+    box-sizing: border-box;
+}
+
+.car {
+  display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 13px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #c8a66a;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #493426;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.date{  width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: #fffaf2;
+    border: 1px solid #d6b878;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(73, 52, 38, 0.13);
+    box-sizing: border-box;}
+
+.payment {  width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: #fffaf2;
+    border: 1px solid #d6b878;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(73, 52, 38, 0.13);
+    box-sizing: border-box;}
+
+.booking-form button { display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 13px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 7px;
+    background: #75502f;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.booking-form button:hover {
+    background: #967044;
+}
